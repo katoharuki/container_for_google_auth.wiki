@@ -44,6 +44,6 @@ DEBIAN_FRONTEND=noninteractive
 <br>
 <参考>  
 Ubuntu Weekly Recipe：第508回　Ubuntuでコマンドラインからワンタイムパスワードを扱う #gihyojp  
-https://gihyo.jp/admin/serial/01/ubuntu-recipe/0508  
+https://gihyo.jp/admin/serial/01/ubuntu-recipe/0508    
 第5章 インストールシステムの起動  
 https://www.debian.org/releases/sarge/s390/ch05s02.html.ja  
